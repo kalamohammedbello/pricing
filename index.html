@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Pricing Section</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+        
+        .pricing-section {
+            padding: 40px 0;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h1 {
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .section-title p {
+            color: #7f8c8d;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 18px;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+        }
+        
+        .pricing-header {
+            padding: 25px 20px;
+            text-align: center;
+            background: linear-gradient(120deg, #4fa9df, #67b26f);
+            color: white;
+            border-radius: 10px 10px 0 0;
+        }
+        
+        .pricing-card.basic .pricing-header {
+            background: linear-gradient(120deg, #4fa9df, #3a7bd5);
+        }
+        
+        .pricing-card.pro .pricing-header {
+            background: linear-gradient(120deg, #f46b45, #eea849);
+        }
+        
+        .pricing-card.enterprise .pricing-header {
+            background: linear-gradient(120deg, #8e2de2, #4a00e0);
+        }
+        
+        .pricing-header h3 {
+            font-weight: 700;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        
+        .price {
+            font-size: 38px;
+            font-weight: 800;
+            margin-bottom: 0;
+        }
+        
+        .price span {
+            font-size: 16px;
+            font-weight: 400;
+        }
+        
+        .pricing-features {
+            padding: 25px;
+            flex-grow: 1;
+        }
+        
+        .pricing-features ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .pricing-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f1f1f1;
+            color: #555;
+        }
+        
+        .pricing-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .pricing-features li i {
+            color: #67b26f;
+            margin-right: 10px;
+        }
+        
+        .pricing-card .btn {
+            display: block;
+            width: 80%;
+            margin: 0 auto 25px;
+            padding: 12px;
+            font-weight: 600;
+            border-radius: 50px;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        
+        .pricing-card.basic .btn {
+            background: #3a7bd5;
+            color: white;
+        }
+        
+        .pricing-card.pro .btn {
+            background: #eea849;
+            color: white;
+        }
+        
+        .pricing-card.enterprise .btn {
+            background: #4a00e0;
+            color: white;
+        }
+        
+        .pricing-card .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .faq-section {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid #eee;
+            margin-top: 40px;
+        }
+        
+        .faq-section h4 {
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 992px) {
+            .pricing-card {
+                margin-bottom: 30px;
+            }
+            
+            .pricing-header {
+                padding: 20px 15px;
+            }
+            
+            .price {
+                font-size: 32px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .pricing-section {
+                padding: 20px 0;
+            }
+            
+            .section-title {
+                margin-bottom: 30px;
+            }
+            
+            .section-title h1 {
+                font-size: 28px;
+            }
+            
+            .section-title p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="pricing-section">
+        <div class="container">
+            <div class="section-title">
+                <h1>PRICING</h1>
+                <p>Necessitations etes consequatur ex aliquid fuga eum quidem sint conssectetur velit.</p>
+            </div>
+            
+            <div class="row">
+                <!-- Basic Plan -->
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <div class="pricing-card basic">
+                        <div class="pricing-header">
+                            <h3>Basic</h3>
+                            <p class="price">$19 <span>/ month</span></p>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Donec volutpat metus in erat</li>
+                                <li><i class="fas fa-check-circle"></i> Vestibulum ut erat consectetur</li>
+                                <li><i class="fas fa-check-circle"></i> Curabitur pretium orci sed metus</li>
+                                <li><i class="fas fa-check-circle"></i> Vivamus tincidunt risus ipsum</li>
+                                <li><i class="fas fa-check-circle"></i> Nullam lobortis nulla in diam</li>
+                            </ul>
+                        </div>
+                        <button class="btn">Choose Plan</button>
+                    </div>
+                </div>
+                
+                <!-- Pro Plan -->
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <div class="pricing-card pro">
+                        <div class="pricing-header">
+                            <h3>Pro</h3>
+                            <p class="price">$49 <span>/ month</span></p>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Donec volutpat metus in erat</li>
+                                <li><i class="fas fa-check-circle"></i> Vestibulum ut erat consectetur</li>
+                                <li><i class="fas fa-check-circle"></i> Curabitur pretium orci sed metus</li>
+                                <li><i class="fas fa-check-circle"></i> Vivamus tincidunt risus ipsum</li>
+                                <li><i class="fas fa-check-circle"></i> Nullam lobortis nulla in diam</li>
+                            </ul>
+                        </div>
+                        <button class="btn">Choose Plan</button>
+                    </div>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <div class="pricing-card enterprise">
+                        <div class="pricing-header">
+                            <h3>Enterprise</h3>
+                            <p class="price">$99 <span>/ month</span></p>
+                        </div>
+                        <div class="pricing-features">
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Donec volutpat metus in erat</li>
+                                <li><i class="fas fa-check-circle"></i> Vestibulum ut erat consectetur</li>
+                                <li><i class="fas fa-check-circle"></i> Curabitur pretium orci sed metus</li>
+                                <li><i class="fas fa-check-circle"></i> Vivamus tincidunt risus ipsum</li>
+                                <li><i class="fas fa-check-circle"></i> Nullam lobortis nulla in diam</li>
+                            </ul>
+                        </div>
+                        <button class="btn">Choose Plan</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-section">
+                <h4><strong>Mauris blandit aliquet elit, eget tincidunt nibh pulvinar?</strong></h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap & jQuery JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
